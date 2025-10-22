@@ -1,0 +1,3 @@
+### *Respuesta a la pregunta de la parte practica:*
+
+Añadiria un nuevo microservicio que se encarge del historial de calculos, dejando al microservicio actual con la responsabilidad de generar estos calculos. Este servicio de calculo le enviaria una peticion a este nuevo servicio tras cada calculo, enviando el "response" que ya contiene la informacion solicitada. Tras esto, el microservicio de historial lo guardaria en un archivo JSON, con el añadido de la fecha y hora del calculo.
